@@ -1,0 +1,11 @@
+mlx>=0.30.0
+numpy
+pillow
+sentencepiece
+imageio[ffmpeg]
+
+[dev]
+torch
+safetensors
+diffusers
+transformers
